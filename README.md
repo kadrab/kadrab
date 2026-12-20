@@ -1,4 +1,4 @@
-![Pixel art of three server clusters exchanging data over glowing connections](./assets/distributed-systems.png)
+![A coding desk and a cup of coffee overlooking the Bosphorus and Galata Tower at dusk](./assets/bosphorus.png)
 
 ## About me
 
