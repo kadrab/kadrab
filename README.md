@@ -1,3 +1,5 @@
+![Pixel art of three server clusters exchanging data over glowing connections](./assets/distributed-systems.png)
+
 ## About me
 
 I lead engineering teams and still write code. Much of my work has been in financial software, building trading systems and the infrastructure that delivers real-time market data.
